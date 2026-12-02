@@ -1,0 +1,33 @@
+body {
+    text-align: left;
+    font-family: "ogg-text", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #DACBAC;
+    padding-left: 25%;
+    padding-right: 25%;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+h1, h2 {
+    color: #377E64;
+    font-family: "trajan-sans-pro", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-weight: 500;
+    margin-top: -20px;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+h3 {
+    font-size: 20px;
+}
